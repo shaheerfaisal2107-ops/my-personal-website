@@ -1,0 +1,6 @@
+body { font-family: "Trebuchet MS", sans-serif; background: #150a2e; color: #e8e4ff;
+  max-width: 44rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+h1 { color: #ff4fd8; text-shadow: 0 0 12px #ff4fd8; }
+h2 { color: #3ef0ff; }
+a  { color: #ffe45e; }
+article { border-left: 3px solid #3ef0ff; padding-left: 1rem; margin-bottom: 2rem; }
